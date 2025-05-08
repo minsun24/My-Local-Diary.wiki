@@ -1,9 +1,8 @@
 # 🗂️ My Local Diary Wiki
 
 ## 📌 목차
-
-### 🐱 프로젝트 소개
-- [0. My Local Diary](./0.-My-Local-Diary)
+### 프로젝트 소개
+- [0. 🐱My Local Diary](./0.-My-Local-Diary)
 - [1. 🧠 기획 의도](./1.-기획-의도)
 - [2. 🚀 서비스 주요 기능](./2.-서비스-주요-기능)
 
